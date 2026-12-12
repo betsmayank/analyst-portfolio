@@ -1,6 +1,6 @@
 # Project 01: E-commerce Business Performance & Customer Experience
 
-**Status:** Seven SQL analysis files and the Power BI semantic model and dashboard are complete. Final packaging and GitHub delivery are in progress.
+**Status:** Complete. Seven SQL analysis files, Power BI semantic model, dashboard QA and GitHub portfolio delivery are finished.
 **Dataset:** Olist Brazilian E-Commerce Public Dataset, 2016–2018.  
 **Tools:** PostgreSQL 18, pgAdmin 4, SQL, Power BI Desktop, DAX, GitHub.
 

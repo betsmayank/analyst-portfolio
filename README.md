@@ -11,7 +11,7 @@ This repository contains three reproducible portfolio projects. Public datasets 
 
 | Project | Business question | Tools | Status |
 |---|---|---|---|
-| [01. E-commerce Business Performance](project-01-ecommerce/README.md) | What drives marketplace sales, repeat purchasing, seller/category performance and delivery experience? | PostgreSQL, SQL, Power BI, DAX | **Seven SQL analyses complete; Power BI build next** |
+| [01. E-commerce Business Performance](project-01-ecommerce/README.md) | What drives marketplace sales, repeat purchasing, seller/category performance and delivery experience? | PostgreSQL, SQL, Power BI, DAX | **Complete: SQL analysis, Power BI dashboard, QA and GitHub publication** |
 | [02. Salesforce CRM Pipeline](project-02-salesforce-crm/README.md) | Where does the sales pipeline lose momentum, and what revenue is forecast? | Salesforce, Tableau Public | Planned |
 | [03. GA4 Conversion Funnel](project-03-ga4-funnel/README.md) | Where do online shopping sessions drop out before purchase? | GA4 sample export, BigQuery SQL, Looker Studio | Planned |
 
@@ -38,4 +38,4 @@ This repository contains three reproducible portfolio projects. Public datasets 
 
 ## Current project status
 
-Project 01 has completed database preparation, data-quality work and seven SQL analysis files. The next step is Power BI semantic modelling, DAX measure reconciliation, dashboard development and publication. See [Project 01 roadmap](docs/project_01_roadmap.md) and [Project 01 README](project-01-ecommerce/README.md).
+Project 01 is complete: database preparation, seven SQL analysis files, Power BI semantic modelling, DAX measure reconciliation, dashboard QA and GitHub publication are finished.
