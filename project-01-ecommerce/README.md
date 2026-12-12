@@ -1,6 +1,6 @@
 # Project 01: E-commerce Business Performance & Customer Experience
 
-**Status:** Seven SQL analysis files complete; Power BI semantic model and dashboard are next.  
+**Status:** Seven SQL analysis files and the Power BI semantic model and dashboard are complete. Final packaging and GitHub delivery are in progress.
 **Dataset:** Olist Brazilian E-Commerce Public Dataset, 2016–2018.  
 **Tools:** PostgreSQL 18, pgAdmin 4, SQL, Power BI Desktop, DAX, GitHub.
 
@@ -82,9 +82,11 @@ Do not repeat these analyses or create duplicate SQL files. Use their outputs as
 - [`../docs/kpi_dictionary.md`](../docs/kpi_dictionary.md): cross-project KPI definitions.
 - [`../docs/project_01_roadmap.md`](../docs/project_01_roadmap.md): Project 01 status and next steps.
 
-## Next phase: Power BI
+## Power BI report
 
-See [`docs/phase_4_powerbi_plan.md`](docs/phase_4_powerbi_plan.md) and the portfolio-level [Project 01 roadmap](../docs/project_01_roadmap.md). The immediate task is to connect Power BI Desktop to PostgreSQL, import the selected staging tables and validate the data model. No additional SQL analysis is planned at this checkpoint.
+The completed Power BI report is available at powerbi/Olist_Ecommerce_Analytics_Final.pbix.
+
+Portfolio screenshots for the ten public-facing dashboard pages are available in powerbi/screenshots/. The internal KPI validation page is retained in the PBIX.
 
 ## Reproduction
 
